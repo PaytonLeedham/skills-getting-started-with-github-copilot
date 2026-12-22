@@ -27,10 +27,10 @@ A super simple FastAPI application that allows students to view and sign up for 
 
 ## Running Tests
 
-From the repository root, install the development dependencies and run the API tests:
+From the repository root, install the dependencies and run the API tests:
 
 ```
-pip install -r requirements-dev.txt
+pip install -r requirements.txt
 pytest
 ```
 
